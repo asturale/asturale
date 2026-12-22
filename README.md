@@ -6,6 +6,9 @@ I work in healthcare leadership and build small tools on the side: secure, priva
 **Reading**
 - **[readrepeat](https://github.com/asturale/readrepeat)**: self-hosted, open-source Readwise alternative
 
+**Learning**
+- **[microbit-tutorials-nl](https://asturale.github.io/microbit-tutorials-nl/)**: step-by-step micro:bit lessons in Dutch for young beginners, with real-world projects made from kitchen foil, fruit and plants ([source](https://github.com/asturale/microbit-tutorials-nl))
+
 **Health and training**
 - **[stryd-ics](https://github.com/asturale/stryd-ics)**: planned Stryd running workouts as a calendar feed
 - **[coldshowers](https://github.com/asturale/coldshowers)**: self-hosted cold shower tracker with timer, streaks and reminders
